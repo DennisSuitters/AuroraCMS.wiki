@@ -1,4 +1,4 @@
-<div class="col-10">
+<div class="col-10 mt-5 p-3">
   <h1>SEO - Title</h1>
   <p>The Title, at least in the case of AuroraCMS, is used to generate the URL as you may have noticed the URL Slug changing as you change the Title input text. It is also used in the Heading of pages as long as the theme has the relevant theme tags in place for heading elements.</p>
   <p>For SEO Purposes the Title is used in the title of each page. Title tags are displayed on search engine results pages as the clickable headline for a given result, and are important for usability, SEO, and social sharing. The title tag of a web page is meant to be an accurate and concise description of a page's content.</p>
