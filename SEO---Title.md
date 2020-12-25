@@ -1,1 +1,0 @@
-Information about using Title's in SEO
