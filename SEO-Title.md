@@ -13,17 +13,17 @@
 <h4>1. Search engine result pages</h4>
 <p>Your title tag determines (with a few exceptions) your display title in SERPs, and is a search visitor's first experience of your site. Even if your site ranks well, a good title can be the make-or-break factor in determining whether or not someone clicks on your link.</p>
 <figure>
-  <img src="images/learning-title-tag-4.png" alt="learning-title-tag-4.png" style="max-width: 100%;">
+  <img src="https://raw.githubusercontent.com/wiki/DiemenDesign/AuroraCMS/images/learning-title-tag-4.png" alt="learning-title-tag-4.png" style="max-width: 100%;">
 </figure>
 <h4>2. Web browsers</h4>
 <p>Your title tag is also displayed at the top of your web browser and acts as a placeholder, especially for people who have many browser tabs open. Unique and easily recognizable titles with important keywords near the front help ensure that people don't lose track of your content.</p>
 <figure>
-  <img src="images/learning-title-tag-5.png" alt="learning-title-tag-5.png" style="max-width: 100%;">
+  <img src=https://raw.githubusercontent.com/wiki/DiemenDesign/AuroraCMS/images/learning-title-tag-5.png" alt="learning-title-tag-5.png" style="max-width: 100%;">
 </figure>
 <h4>3. Social networks</h4>
 <p>Some external websites — especially social networks — will use your title tag to determine what to display when you share that page. Here's a screenshot from Facebook, for example:</p>
 <figure>
-  <img src="images/learning-title-tag-6.png" alt="learning-title-tag-6.png" style="max-width: 100%;">
+  <img src=https://raw.githubusercontent.com/wiki/DiemenDesign/AuroraCMS/images/learning-title-tag-6.png" alt="learning-title-tag-6.png" style="max-width: 100%;">
 </figure>
 <p>Keep in mind that some social networks (including Facebook and Twitter) have their own <a href="https://moz.com/blog/meta-data-templates-123">meta tags</a>, allowing you to specify titles that differ from your main title tag. This can allow you to optimize for each network, and provide longer titles when/where they might be beneficial.</p>
 <hr>
@@ -33,13 +33,13 @@
 <p>If your title is too long, search engines may cut it off by adding an ellipsis ("...") and could end up omitting important words. While we generally recommend keeping your titles under 60 characters long, the exact limit is a bit more complicated and is based on a 600-pixel container.</p>
 <p>Some characters naturally take up more space. A character like uppercase "W" is wider than a lowercase character like "i" or "t". Take a look at the examples below:</p>
 <figure>
-  <img src="images/learning-title-tag-1.png" alt="learning-title-tag-1.png">
+  <img src=https://raw.githubusercontent.com/wiki/DiemenDesign/AuroraCMS/images/learning-title-tag-1.png" alt="learning-title-tag-1.png">
 </figure>
 <p>The first title displays a full 77 characters because the "ittl" in "Littlest" is very narrow, and the title contains pipes ("|"). The second title cuts off after only 42 characters because of wide capital letters (like "W") and the fact that the next word in the title tag is the full website name.</p>
 <p>Try to avoid ALL CAPS titles. They may be hard for search visitors to read, and may severely limit the number of characters Google will display.</p>
 <p>Keep in mind that, even within a reasonable length limit, search engines may choose to display a different title than what you provide in your title tag. For example, Google might append your brand to the display title, like this one:</p>
 <figure>
-  <img src="images/learning-title-tag-2.png" alt="learning-title-tag-2.png" style="max-width: 100%;">
+  <img src=https://raw.githubusercontent.com/wiki/DiemenDesign/AuroraCMS/images/learning-title-tag-2.png" alt="learning-title-tag-2.png" style="max-width: 100%;">
 </figure>
 <p>Here, because Google cut off the text before adding the brand (the text before "..." is the original text), only 35 characters of the original title were displayed. See more below about how to prevent search engines from rewriting your title tags.</p>
 <p>Keep in mind that longer titles may work better for social sharing in some cases, and some titles are just naturally long. It's good to be mindful of how your titles appear in search results, but there are no penalties for using a long title. Use your judgment, and think like a search visitor.</p>
